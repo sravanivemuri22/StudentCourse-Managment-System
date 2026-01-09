@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\satya\\source\\repos\\StudentCourse Management\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB71922-AE7C-4DF9-B40A-AC1AD24849F8}|StudentCourse Management.csproj|c:\\users\\satya\\source\\repos\\studentcourse management\\controllers\\enrollmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCB71922-AE7C-4DF9-B40A-AC1AD24849F8}|StudentCourse Management.csproj|solutionrelative:controllers\\enrollmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB71922-AE7C-4DF9-B40A-AC1AD24849F8}|StudentCourse Management.csproj|c:\\users\\satya\\source\\repos\\studentcourse management\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCB71922-AE7C-4DF9-B40A-AC1AD24849F8}|StudentCourse Management.csproj|solutionrelative:controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB71922-AE7C-4DF9-B40A-AC1AD24849F8}|StudentCourse Management.csproj|c:\\users\\satya\\source\\repos\\studentcourse management\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCB71922-AE7C-4DF9-B40A-AC1AD24849F8}|StudentCourse Management.csproj|solutionrelative:models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB71922-AE7C-4DF9-B40A-AC1AD24849F8}|StudentCourse Management.csproj|c:\\users\\satya\\source\\repos\\studentcourse management\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCB71922-AE7C-4DF9-B40A-AC1AD24849F8}|StudentCourse Management.csproj|solutionrelative:controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB71922-AE7C-4DF9-B40A-AC1AD24849F8}|StudentCourse Management.csproj|c:\\users\\satya\\source\\repos\\studentcourse management\\models\\studentcoursemodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{FCB71922-AE7C-4DF9-B40A-AC1AD24849F8}|StudentCourse Management.csproj|solutionrelative:models\\studentcoursemodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB71922-AE7C-4DF9-B40A-AC1AD24849F8}|StudentCourse Management.csproj|c:\\users\\satya\\source\\repos\\studentcourse management\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCB71922-AE7C-4DF9-B40A-AC1AD24849F8}|StudentCourse Management.csproj|solutionrelative:models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB71922-AE7C-4DF9-B40A-AC1AD24849F8}|StudentCourse Management.csproj|c:\\users\\satya\\source\\repos\\studentcourse management\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FCB71922-AE7C-4DF9-B40A-AC1AD24849F8}|StudentCourse Management.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCB71922-AE7C-4DF9-B40A-AC1AD24849F8}|StudentCourse Management.csproj|c:\\users\\satya\\source\\repos\\studentcourse management\\models\\studentcoursemodel.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCB71922-AE7C-4DF9-B40A-AC1AD24849F8}|StudentCourse Management.csproj|solutionrelative:models\\studentcoursemodel.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\satya\\source\\repos\\StudentCourse Management\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Models\\Student.cs",
+              "ToolTip": "C:\\Users\\satya\\source\\repos\\StudentCourse Management\\Models\\Student.cs",
+              "RelativeToolTip": "Models\\Student.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T17:40:59.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnrollmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\satya\\source\\repos\\StudentCourse Management\\Controllers\\EnrollmentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EnrollmentsController.cs",
+              "ToolTip": "C:\\Users\\satya\\source\\repos\\StudentCourse Management\\Controllers\\EnrollmentsController.cs",
+              "RelativeToolTip": "Controllers\\EnrollmentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T17:39:53.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CoursesController.cs",
+              "DocumentMoniker": "C:\\Users\\satya\\source\\repos\\StudentCourse Management\\Controllers\\CoursesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CoursesController.cs",
+              "ToolTip": "C:\\Users\\satya\\source\\repos\\StudentCourse Management\\Controllers\\CoursesController.cs",
+              "RelativeToolTip": "Controllers\\CoursesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T17:39:00.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\satya\\source\\repos\\StudentCourse Management\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\satya\\source\\repos\\StudentCourse Management\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "Controllers\\StudentsController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwDQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T17:36:39.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "C:\\Users\\satya\\source\\repos\\StudentCourse Management\\Models\\Enrollment.cs",
+              "RelativeDocumentMoniker": "Models\\Enrollment.cs",
+              "ToolTip": "C:\\Users\\satya\\source\\repos\\StudentCourse Management\\Models\\Enrollment.cs",
+              "RelativeToolTip": "Models\\Enrollment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T17:35:14.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentcourseModel.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\satya\\source\\repos\\StudentCourse Management\\Models\\StudentcourseModel.edmx",
+              "RelativeDocumentMoniker": "Models\\StudentcourseModel.edmx",
+              "ToolTip": "C:\\Users\\satya\\source\\repos\\StudentCourse Management\\Models\\StudentcourseModel.edmx [Diagram1]",
+              "RelativeToolTip": "Models\\StudentcourseModel.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-01-08T16:53:51.344Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\satya\\source\\repos\\StudentCourse Management\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\satya\\source\\repos\\StudentCourse Management\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T17:43:19.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentcourseModel.Context.cs",
+              "DocumentMoniker": "C:\\Users\\satya\\source\\repos\\StudentCourse Management\\Models\\StudentcourseModel.Context.cs",
+              "RelativeDocumentMoniker": "Models\\StudentcourseModel.Context.cs",
+              "ToolTip": "C:\\Users\\satya\\source\\repos\\StudentCourse Management\\Models\\StudentcourseModel.Context.cs",
+              "RelativeToolTip": "Models\\StudentcourseModel.Context.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T17:01:56.609Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
